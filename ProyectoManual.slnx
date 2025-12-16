@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="appWeb01/appWeb01.csproj" />
+  <Project Path="appWeb02/appWeb02.csproj" />
+</Solution>
