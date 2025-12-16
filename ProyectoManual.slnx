@@ -1,4 +1,13 @@
 <Solution>
   <Project Path="appWeb01/appWeb01.csproj" />
   <Project Path="appWeb02/appWeb02.csproj" />
+  <Project Path="appWeb03/appWeb03.csproj" />
+  <Project Path="appWeb04/appWeb04.csproj" />
+  <Project Path="appWeb05/appWeb05.csproj" />
+  <Project Path="appWeb06/appWeb06.csproj" />
+  <Project Path="appWeb07/appWeb07.csproj" />
+  <Project Path="appWeb08/appWeb08.csproj" />
+  <Project Path="ExamenFinal/ExamenFinal.csproj" />
+  <Project Path="ExamenT1/ExamenT1.csproj" />
+  <Project Path="ExamenT2/ExamenT2.csproj" />
 </Solution>
